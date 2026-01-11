@@ -49,6 +49,8 @@ Each folder contains:
 
 I have successfully completed CS50’s Programming with R Challenge and earned the official certificate.
 
+You can check the certificate [here](https://certificates.cs50.io/3459c356-95d4-41d9-8280-f8b18bc3a979.pdf?size=A4)
+
 This repository was created after course completion and reflects my own work and understanding.
 
 ## **⚠️ Academic Integrity Notice**
