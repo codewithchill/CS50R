@@ -1,0 +1,15 @@
+Package: studenthelper
+Title: Student Helper
+Description: A package that helps students calculate their GPA from a list of grades, predict the scores needed on final exams to achieve a target grade, and manage their study time with a countdown timer.
+Version: 0.1.0
+Authors@R: person(
+  "Swarnadeep",
+  "Paul",
+  email = "swarnadeep.paul.007@gmail.com",
+  role = c("aut", "cre", "cph")
+  )
+License: MIT + file LICENSE
+Video: https://youtu.be/SHu9oXA_q7A
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
